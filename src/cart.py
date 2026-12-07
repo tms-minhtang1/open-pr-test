@@ -12,3 +12,14 @@ def subtotal(items):
 def apply_discount(amount, percent):
     """Reduce amount by percent."""
     return amount - amount * percent / 100
+
+
+def total_with_tax(items, tax_rate):
+    """Subtotal plus tax, rounded to cents."""
+    amount = subtotal(items)
+    return round(amount + amount * tax_rate, 2)
+
+
+def apply_coupon(amount, coupon):
+    """Apply a coupon dict {"percent": int}."""
+    return apply_discount(amount, coupon["percent"])
