@@ -9,9 +9,9 @@ def subtotal(items):
     return total
 
 
-def apply_discount(amount, percent):
-    """Reduce amount by percent."""
-    return amount - amount * percent / 100
+def apply_discount(amount, rate):
+    """Reduce amount by rate, a fraction between 0 and 1."""
+    return amount - amount * rate
 
 
 def total_with_tax(items, tax_rate):
