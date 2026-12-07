@@ -12,3 +12,8 @@ def subtotal(items):
 def apply_discount(amount, percent):
     """Reduce amount by percent."""
     return amount - amount * percent / 100
+
+
+def total_with_shipping(items, shipping):
+    """Subtotal plus a flat shipping fee."""
+    return subtotal(items) + shipping
