@@ -17,3 +17,8 @@ def apply_discount(amount, percent):
 def total_with_shipping(items, shipping):
     """Subtotal plus a flat shipping fee."""
     return subtotal(items) + shipping
+
+
+def average_price(items):
+    """Mean unit price across the cart."""
+    return subtotal(items) / len(items)
